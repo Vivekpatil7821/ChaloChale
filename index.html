@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover amazing places, unique experiences and unforgettable journeys with ChaloChale.">
+
+    <title>ChaloChale - Explore the World, Create Memories</title>
+
+    <!-- Faster image loading -->
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================= -->
+    <!-- Navbar Start -->
+    <!-- ========================= -->
+
+    <nav class="navbar navbar-expand-lg site-navbar">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.svg" alt="ChaloChale Logo" class="logo-img">
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- Navbar Menu -->
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="destinations.html">
+                            Destinations
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="packages.html">
+                            Tour Packages
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Plan Your Trip -->
+                <a href="packages.html" class="btn btn-orange">
+                    Plan Your Trip
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ========================= -->
+    <!-- Navbar End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Hero Start -->
+    <!-- ========================= -->
+
+    <section class="hero">
+
+        <img class="bg-img" src="images/hero/home.jpg" alt="" fetchpriority="high"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=60'">
+
+        <div class="container">
+
+            <h1>
+                Explore the World<br>
+                Create Memories
+            </h1>
+
+            <p>
+                Discover amazing places, unique experiences and
+                unforgettable journeys with ChaloChale.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Hero End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Search Bar Start -->
+    <!-- ========================= -->
+
+    <div class="search-wrap">
+
+        <div class="container">
+
+            <form action="destinations.html" class="search-bar">
+
+                <div class="search-field">
+                    <label>Where to?</label>
+                    <input type="text" name="q" placeholder="Search destinations">
+                </div>
+
+                <div class="search-field">
+                    <label>When</label>
+                    <input type="date">
+                </div>
+
+                <div class="search-field">
+                    <label>Travelers</label>
+                    <input type="text" placeholder="Add guests">
+                </div>
+
+                <button class="btn btn-orange btn-lg">
+                    Explore Now
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- Search Bar End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Featured Destinations -->
+    <!-- ========================= -->
+
+    <section class="section">
+
+        <div class="container">
+
+            <p class="section-label">
+                FEATURED DESTINATIONS
+            </p>
+
+            <h2 class="section-title">
+                Top Destinations for You
+            </h2>
+
+
+            <div class="row g-4">
+
+                <!-- Maldives -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="maldives" data-category="Beaches &amp; Islands" data-price="89999" data-rating="4.9" data-days="5">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=70'" src="images/destinations/maldives.jpg" alt="Maldives" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Maldives</h5>
+
+                            <p>Experience crystal-clear waters, luxurious overwater villas, and unforgettable island sunsets.</p>
+
+                            <a href="packages.html?dest=Maldives" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Swiss Alps -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="swiss alps" data-category="Mountains &amp; Hills" data-price="94999" data-rating="4.8" data-days="7">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=600&q=70'" src="images/destinations/swiss-alps.jpg" alt="Swiss Alps" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Swiss Alps</h5>
+
+                            <p>Explore breathtaking mountain landscapes, charming villages, and scenic alpine adventures.</p>
+
+                            <a href="packages.html?dest=Swiss Alps" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Santorini -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="santorini" data-category="Heritage &amp; Culture" data-price="81999" data-rating="4.8" data-days="6">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=600&q=70'" src="images/destinations/santorini.jpg" alt="Santorini" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Santorini</h5>
+
+                            <p>Discover iconic whitewashed architecture, blue domes, and spectacular Aegean sunsets.</p>
+
+                            <a href="packages.html?dest=Santorini" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Bali -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="bali" data-category="Beaches &amp; Islands" data-price="69999" data-rating="4.7" data-days="6">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=70'" src="images/destinations/bali.jpg" alt="Bali" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Bali</h5>
+
+                            <p>Enjoy tropical beaches, lush rice terraces, ancient temples, and vibrant local culture.</p>
+
+                            <a href="packages.html?dest=Bali" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Paris -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="paris" data-category="City Explorations" data-price="79999" data-rating="4.7" data-days="5">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=70'" src="images/destinations/paris.jpg" alt="Paris" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Paris</h5>
+
+                            <p>Visit world-famous landmarks, charming cafés, museums, and romantic city streets.</p>
+
+                            <a href="packages.html?dest=Paris" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Dubai -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="dubai" data-category="City Explorations" data-price="74999" data-rating="4.7" data-days="4">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=70'" src="images/destinations/dubai.jpg" alt="Dubai" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Dubai</h5>
+
+                            <p>Experience luxury shopping, desert safaris, futuristic skylines, and iconic attractions.</p>
+
+                            <a href="packages.html?dest=Dubai" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Thailand -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="thailand" data-category="Beaches &amp; Islands" data-price="64999" data-rating="4.8" data-days="6">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=600&q=70'" src="images/destinations/thailand.jpg" alt="Thailand" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Thailand</h5>
+
+                            <p>Relax on beautiful beaches while exploring vibrant markets, temples, and island adventures.</p>
+
+                            <a href="packages.html?dest=Thailand" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Jaipur -->
+                <div class="col-6 col-md-4 col-lg-2 item" data-name="jaipur" data-category="Heritage &amp; Culture" data-price="28999" data-rating="4.6" data-days="3">
+
+                    <div class="dest-card">
+
+                        <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=70'" src="images/destinations/jaipur.jpg" alt="Jaipur" loading="lazy" decoding="async">
+
+                        <div class="dest-body">
+
+                            <h5>Jaipur</h5>
+
+                            <p>Explore magnificent forts, royal palaces, colorful bazaars, and rich Rajasthani heritage.</p>
+
+                            <a href="packages.html?dest=Jaipur" class="btn btn-orange btn-sm">
+                                Explore Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Featured Destinations End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Popular Packages -->
+    <!-- ========================= -->
+
+    <section class="section bg-soft">
+
+        <div class="container">
+
+            <p class="section-label">
+                POPULAR PACKAGES
+            </p>
+
+            <h2 class="section-title">
+                Handpicked Tour Packages
+            </h2>
+
+
+            <div class="row g-4">
+
+                <!-- Maldives Paradise Escape -->
+                <div class="col-md-6 col-lg-3 item" data-name="maldives paradise escape maldives" data-category="Romantic &amp; Honeymoon" data-price="89999" data-rating="4.9" data-days="5">
+
+                    <div class="pack-card">
+
+                        <div class="pack-img">
+
+                            <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=70'" src="images/destinations/maldives.jpg" alt="Maldives Paradise Escape" loading="lazy" decoding="async">
+
+                            <span class="days-badge">5 Days / 4 Nights</span>
+
+                            <button class="heart-btn" type="button" aria-label="Save">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="pack-body">
+
+                            <h5>Maldives Paradise Escape</h5>
+
+                            <div class="pack-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Maldives</span>
+                                <span><i class="fa-solid fa-star"></i> <b>4.9</b> (120)</span>
+                            </div>
+
+                            <p>Relax in luxurious overwater villas with crystal-clear lagoons, island hopping, and sunset cruises.</p>
+
+                            <div class="pack-footer">
+
+                                <p class="pack-price">
+                                    ₹ 89999 <small>/ per person</small>
+                                </p>
+
+                                <a href="contact.html?trip=Maldives%20Paradise%20Escape" class="btn btn-orange w-100 book-btn" data-trip="Maldives Paradise Escape">
+                                    Explore Package
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Swiss Alps Adventure -->
+                <div class="col-md-6 col-lg-3 item" data-name="swiss alps adventure switzerland" data-category="Adventure" data-price="94999" data-rating="4.8" data-days="6">
+
+                    <div class="pack-card">
+
+                        <div class="pack-img">
+
+                            <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=600&q=70'" src="images/destinations/swiss-alps.jpg" alt="Swiss Alps Adventure" loading="lazy" decoding="async">
+
+                            <span class="days-badge">6 Days / 5 Nights</span>
+
+                            <button class="heart-btn" type="button" aria-label="Save">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="pack-body">
+
+                            <h5>Swiss Alps Adventure</h5>
+
+                            <div class="pack-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Switzerland</span>
+                                <span><i class="fa-solid fa-star"></i> <b>4.8</b> (110)</span>
+                            </div>
+
+                            <p>Experience breathtaking alpine landscapes, scenic train journeys, and charming mountain villages.</p>
+
+                            <div class="pack-footer">
+
+                                <p class="pack-price">
+                                    ₹ 94999 <small>/ per person</small>
+                                </p>
+
+                                <a href="contact.html?trip=Swiss%20Alps%20Adventure" class="btn btn-orange w-100 book-btn" data-trip="Swiss Alps Adventure">
+                                    Explore Package
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Bali Bliss Retreat -->
+                <div class="col-md-6 col-lg-3 item" data-name="bali bliss retreat bali" data-category="Family Friendly" data-price="69999" data-rating="4.7" data-days="5">
+
+                    <div class="pack-card">
+
+                        <div class="pack-img">
+
+                            <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=70'" src="images/destinations/bali.jpg" alt="Bali Bliss Retreat" loading="lazy" decoding="async">
+
+                            <span class="days-badge">5 Days / 4 Nights</span>
+
+                            <button class="heart-btn" type="button" aria-label="Save">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="pack-body">
+
+                            <h5>Bali Bliss Retreat</h5>
+
+                            <div class="pack-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Bali</span>
+                                <span><i class="fa-solid fa-star"></i> <b>4.7</b> (95)</span>
+                            </div>
+
+                            <p>Explore tropical beaches, iconic temples, waterfalls, and authentic Balinese culture.</p>
+
+                            <div class="pack-footer">
+
+                                <p class="pack-price">
+                                    ₹ 69999 <small>/ per person</small>
+                                </p>
+
+                                <a href="contact.html?trip=Bali%20Bliss%20Retreat" class="btn btn-orange w-100 book-btn" data-trip="Bali Bliss Retreat">
+                                    Explore Package
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Dubai Luxury Getaway -->
+                <div class="col-md-6 col-lg-3 item" data-name="dubai luxury getaway dubai" data-category="Family Friendly" data-price="74999" data-rating="4.7" data-days="4">
+
+                    <div class="pack-card">
+
+                        <div class="pack-img">
+
+                            <img onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=70'" src="images/destinations/dubai.jpg" alt="Dubai Luxury Getaway" loading="lazy" decoding="async">
+
+                            <span class="days-badge">4 Days / 3 Nights</span>
+
+                            <button class="heart-btn" type="button" aria-label="Save">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="pack-body">
+
+                            <h5>Dubai Luxury Getaway</h5>
+
+                            <div class="pack-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Dubai</span>
+                                <span><i class="fa-solid fa-star"></i> <b>4.7</b> (102)</span>
+                            </div>
+
+                            <p>Enjoy luxury shopping, desert safaris, world-class attractions, and premium accommodations.</p>
+
+                            <div class="pack-footer">
+
+                                <p class="pack-price">
+                                    ₹ 74999 <small>/ per person</small>
+                                </p>
+
+                                <a href="contact.html?trip=Dubai%20Luxury%20Getaway" class="btn btn-orange w-100 book-btn" data-trip="Dubai Luxury Getaway">
+                                    Explore Package
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Popular Packages End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Why Choose Section -->
+    <!-- ========================= -->
+
+    <section class="section">
+
+        <div class="container">
+
+            <p class="section-label">
+                WHY CHOOSE US
+            </p>
+
+            <h2 class="section-title">
+                Why Choose ChaloChale?
+            </h2>
+
+
+            <div class="row g-4">
+
+                <!-- Best Price Guarantee -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <h5>Best Price Guarantee</h5>
+                        <p>Get the best deals and unbeatable prices for amazing experiences.</p>
+                    </div>
+                </div>
+
+                <!-- 24/7 Customer Support -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <h5>24/7 Customer Support</h5>
+                        <p>We are here to help you anytime before, during and after your trip.</p>
+                    </div>
+                </div>
+
+                <!-- Handpicked Experiences -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <h5>Handpicked Experiences</h5>
+                        <p>Curated tours and unique experiences just for you.</p>
+                    </div>
+                </div>
+
+                <!-- Trusted &amp; Secure -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <h5>Trusted &amp; Secure</h5>
+                        <p>Safe bookings, secure payments and trusted travel partners.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Why Choose End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Reviews Section -->
+    <!-- ========================= -->
+
+    <section class="section bg-soft">
+
+        <div class="container">
+
+            <p class="section-label">
+                WHAT OUR TRAVELERS SAY
+            </p>
+
+            <h2 class="section-title">
+                Happy Travelers
+            </h2>
+
+
+            <div class="row g-4">
+
+                <!-- Aarav Mehta -->
+                <div class="col-md-4">
+                    <div class="why-card text-start">
+                        <p class="stars">★★★★★</p>
+                        <p>“Seamless booking and a fantastic Goa trip. The team handled everything!”</p>
+                        <h6 class="mb-0">Aarav Mehta</h6>
+                        <small class="text-muted">Mumbai</small>
+                    </div>
+                </div>
+
+                <!-- Priya Sharma -->
+                <div class="col-md-4">
+                    <div class="why-card text-start">
+                        <p class="stars">★★★★★</p>
+                        <p>“Our Maldives honeymoon was perfect. Great value and zero stress.”</p>
+                        <h6 class="mb-0">Priya Sharma</h6>
+                        <small class="text-muted">Delhi</small>
+                    </div>
+                </div>
+
+                <!-- Rohan Iyer -->
+                <div class="col-md-4">
+                    <div class="why-card text-start">
+                        <p class="stars">★★★★★</p>
+                        <p>“The Manali adventure package was well planned and super safe.”</p>
+                        <h6 class="mb-0">Rohan Iyer</h6>
+                        <small class="text-muted">Bengaluru</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Reviews End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Newsletter Start -->
+    <!-- ========================= -->
+
+    <section class="newsletter-section">
+
+        <div class="container">
+
+            <div class="newsletter-box">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-3">
+                        <img src="images/travel-kit.svg" alt="Travel Luggage and Camera" class="img-fluid">
+                    </div>
+
+                    <div class="col-lg-4">
+
+                        <h3>
+                            Get Travel Inspiration &amp; Exclusive Deals
+                        </h3>
+
+                        <p class="mb-0">
+                            Subscribe to our newsletter and get the best
+                            travel tips and offers straight to your inbox.
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-5">
+
+                        <form id="newsletterForm" class="newsletter-form">
+
+                            <input type="email"
+                                placeholder="Enter your email address"
+                                required>
+
+                            <button type="submit" class="btn btn-orange">
+                                Subscribe Now
+                            </button>
+
+                        </form>
+
+                        <small id="newsletterMsg"></small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Newsletter End -->
+    <!-- ========================= -->
+
+
+    <!-- ========================= -->
+    <!-- Footer Start -->
+    <!-- ========================= -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-lg-4 mb-4">
+
+                    <img src="images/logo-white.svg" alt="ChaloChale Logo" class="footer-logo">
+
+                    <p class="mt-4">
+                        Your trusted travel partner for unforgettable
+                        journeys across the globe.
+                    </p>
+
+                    <div class="social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 col-lg-2 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+
+                        <li>
+                            <a href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="destinations.html">
+                                Destinations
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html">
+                                Tour Packages
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">
+                                Contact Us
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- Top Destinations -->
+                <div class="col-6 col-lg-2 mb-4">
+                    <h5>Top Destinations</h5>
+                    <ul class="list-unstyled">
+
+                        <li>
+                            <a href="destinations.html?q=Maldives">
+                                Maldives
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="destinations.html?q=Switzerland">
+                                Switzerland
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="destinations.html?q=Greece">
+                                Greece
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="destinations.html?q=Thailand">
+                                Thailand
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="destinations.html?q=Bali">
+                                Bali
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="col-6 col-lg-2 mb-4">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled">
+
+                        <li>
+                            <a href="#">
+                                FAQs
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Booking Policy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Terms &amp; Conditions
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Cancellation Policy
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-6 col-lg-2 mb-4">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled contact-list">
+                        <li><i class="fa-solid fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@chalochale.com">info@chalochale.com</a></li>
+                        <li><i class="fa-solid fa-location-dot"></i> <em>123 Travel Street,<br>New Delhi, India</em></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2024 ChaloChale. All rights reserved.</span>
+                <span>Made with <i class="fa-solid fa-heart"></i> for travelers</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================= -->
+    <!-- Footer End -->
+    <!-- ========================= -->
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
